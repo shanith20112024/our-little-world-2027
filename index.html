@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1933">
+  <meta name="description" content="A New Year letter from Sha. Twelve months of memories, a thousand reasons to smile, and a beautiful future to dream about.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Our Story — 2026 to Forever</title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js?v=2" defer></script>
+  <script src="app.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <button class="wordmark" type="button" data-go="0" aria-label="Go to welcome"><span class="mark">♡</span><span>our story<span class="wordmark-date">2026 — forever</span></span></button>
+    <nav class="desktop-nav" aria-label="Journey chapters" id="desktop-nav"></nav>
+    <div class="header-actions">
+      <button id="music-button" class="icon-button" type="button" aria-label="Music options" title="Our song">♫</button>
+      <button id="menu-button" class="icon-button menu-button" type="button" aria-label="Open chapter menu" aria-expanded="false">☰</button>
+    </div>
+    <div class="progress-track"><div id="journey-progress"></div></div>
+  </header>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Journey chapters" hidden></nav>
+  <main id="main" tabindex="-1">
+    <section class="page hero" data-page="0">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="gold-line"></span> A NEW YEAR LETTER FROM YOUR SHA</div>
+        <p class="hero-year">2027</p>
+        <h1>Happy New Year,<br><em>my Sullkutty.</em></h1>
+        <p class="hero-intro">Another year to love you, annoy you, believe in you and build our dreams together.</p>
+        <div class="actions"><button class="primary" data-go="1">Begin our journey <span aria-hidden="true">↗</span></button><button class="text-button" data-open-music>Our song ♫</button></div>
+        <div class="hero-foot"><span>12 months of us</span><span class="tiny-star">✦</span><span>So much more ahead</span></div>
+      </div>
+      <div class="hero-art" aria-label="Two photographs from our 2026 memories">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="art-star star-one">✦</div><div class="art-star star-two">✧</div><div class="art-star star-three">✦</div>
+        <figure class="hero-photo photo-back"><img src="assets/photos/01.webp" alt="Our January memory"><figcaption>January</figcaption></figure>
+        <figure class="hero-photo photo-front"><img src="assets/photos/12.webp" alt="Our December memory"><figcaption>with you, always ♡</figcaption></figure>
+        <div class="round-seal"><span>FROM</span><b>Sha</b><span>WITH LOVE</span></div>
+      </div>
+      <span class="hero-bottom">Made with all my love, for you.</span>
+    </section>
+    <section class="page editorial" data-page="1" hidden>
+      <div class="section-heading"><p class="eyebrow">OUR BEGINNING</p><h2>Before anything else,<br><em>we were friends.</em></h2><p>Not every love story begins with love at first sight. Ours grew in its own beautiful way.</p></div>
+      <div class="story-layout">
+        <figure class="story-photo"><img src="assets/photos/03.webp" alt="A memory of the two of us"><figcaption>Some things are worth finding slowly.</figcaption></figure>
+        <div class="story-track">
+          <article><span class="story-dot"></span><h3>Strangers</h3><p>There was a time when we were simply two people living our own lives, with no idea what we would mean to each other one day.</p></article>
+          <article><span class="story-dot"></span><h3>Friends</h3><p>Then came our conversations, silly moments and laughter. Those memories still make me smile, because our friendship is where so much of our story began.</p></article>
+          <article><span class="story-dot"></span><h3>And then, us.</h3><p>Somewhere along the way, you became someone I wanted beside me — not just for the happy moments, but through all the ordinary days too.</p></article>
+        </div>
+      </div>
+      <div class="paper-note"><h3>Through everything, together</h3><p>We have had smiles, silly fights, misunderstandings and moments that taught us patience. I don't need us to be perfect. I want us to keep learning how to understand each other, speak with kindness and make room for both of our feelings.</p><p class="signature">Your Sha ♡</p></div>
+      <div class="section-heading compact"><p class="eyebrow">THE LITTLE THINGS</p><h2>What I love about you</h2></div>
+      <div class="mini-grid" id="little-things"></div>
+      <div class="page-end"><button class="primary" data-go="2">Relive our 2026 <span>→</span></button></div>
+    </section>
+    <section class="page editorial" data-page="2" hidden>
+      <div class="section-heading"><p class="eyebrow">THE MEMORY ALBUM</p><h2>12 months.<br><em>Countless little moments.</em></h2><p>Every picture holds a little piece of our 2026. Tap a memory to open it.</p></div>
+      <div class="memory-grid" id="memory-grid"></div>
+      <div class="numbers"><div><strong>365</strong><span>days in 2026</span></div><div><strong>12</strong><span>months of memories</span></div><div><strong>2</strong><span>dreamers</span></div><div><strong>∞</strong><span>more memories to make</span></div></div>
+      <blockquote>“2026 was filled with little pieces of us. Thank you for being part of my days, my prayers and my happiest moments.”</blockquote>
+      <div class="page-end"><button class="primary" data-go="3">Open your letters <span>→</span></button></div>
+    </section>
+    <section class="page editorial" data-page="3" hidden>
+      <div class="section-heading"><p class="eyebrow">WHENEVER YOU NEED ME</p><h2>Open when...</h2><p>Letters for the days when you need a little piece of my heart.</p></div>
+      <div class="letters-grid" id="letters-grid"></div>
+      <div class="page-end"><button class="primary" data-go="4">Your little challenge <span>→</span></button></div>
+    </section>
+    <section class="page editorial quiz-page" data-page="4" hidden>
+      <div class="section-heading"><p class="eyebrow">THE SECRET IS LOCKED</p><h2>How well do you<br><em>know your girl?</em></h2><p>10 questions, four tricky choices each. Sullkutty, only a perfect 10/10 opens the last surprise.</p></div>
+      <div class="quiz-card" id="quiz-card">
+        <div id="quiz-play">
+          <div class="quiz-meta"><span id="quiz-progress"></span><span id="quiz-attempt"></span></div>
+          <div class="quiz-meter"><div id="quiz-meter"></div></div>
+          <h3 id="question-text"></h3>
+          <div id="answer-options" role="radiogroup" aria-labelledby="question-text"></div>
+          <p id="quiz-error" role="alert" class="quiz-error" hidden></p>
+          <div class="quiz-controls"><button id="quiz-prev" class="secondary">← Previous</button><button id="quiz-next" class="primary">Next question →</button></div>
+          <p class="quiz-small">Choose one answer for every question. Your score appears only after submission.</p>
+        </div>
+        <div id="quiz-result" class="quiz-result" hidden aria-live="polite"></div>
+      </div>
+      <div class="locked-note"><span>♧</span><p>Behind this challenge: a voice note, a special picture, love letters and little gifts. No shortcuts, Kumaruu!</p></div>
+    </section>
+    <section class="page editorial" data-page="5" hidden>
+      <div class="section-heading"><p class="eyebrow">YOUR SECRET SURPRISE</p><h2>Just for you,<br><em>my Kunjikutty.</em></h2><p>You earned it! Here are the little pieces of my heart I've been saving for you.</p></div>
+      <div class="voice-card"><div class="voice-art"><span>♡</span></div><div><p class="eyebrow">A VOICE NOTE FROM SHA</p><h3>Some feelings sound better in my voice.</h3><p>Close your eyes, Sullkutty, and listen whenever you want to hear me.</p><audio id="voice" controls preload="metadata"><source src="assets/audio/sha-voice.mp3" type="audio/mpeg"><source src="assets/audio/sha-voice.ogg" type="audio/ogg">Your browser cannot play this recording. <a href="assets/audio/sha-voice.mp3">Open the audio file.</a></audio></div></div>
+      <div class="secret-photo"><figure><button class="photo-open" data-photo="special" aria-label="Enlarge our special photograph"><img src="assets/photos/special.webp" alt="Our special photograph" loading="lazy"></button><figcaption>My favourite place is right here with you.</figcaption></figure><div><p class="eyebrow">ONE MORE MEMORY</p><h3>My favourite place in the world</h3><p>It isn't a city or a beautiful destination. It's the feeling of being close to you. If I could pause time, I'd choose little moments like this, my Sullkutty.</p><p class="signature">With all my love, Sha.</p></div></div>
+      <div class="paper-note letter-paper" id="deep-letter"></div>
+      <div class="section-heading compact"><p class="eyebrow">LITTLE GIFTS</p><h2>Your love coupons</h2><p>Tap to reveal each little promise.</p></div>
+      <div id="coupon-grid" class="coupon-grid"></div>
+      <div class="paper-note letter-paper" id="future-letter"></div>
+      <div class="paper-note letter-paper" id="husband-letter"></div>
+      <div class="page-end"><button class="primary" data-go="6">One last thing <span>→</span></button></div>
+    </section>
+    <section class="page finale" data-page="6" hidden>
+      <div class="finale-inner"><p class="eyebrow">THE NEXT CHAPTER STARTS HERE</p><span class="finale-heart">♡</span><h2>2026 was our memory.<br>2027 is our opportunity.<br><em>2028 is our dream.</em></h2><p>And beyond that, I hope we have many more years to laugh, grow, travel, support each other and build the life we dream of.</p><h3>Ready for another 365 days of us?</h3><div class="actions final-answers"><button class="primary" data-final-answer>Yes, always ♡</button><button class="secondary" data-final-answer>Not just 365 days, forever!</button></div><div id="final-message" hidden aria-live="polite"><h3>Here's to our forever.</h3><p>Happy New Year, my Sullkutty. I love you so much.</p><p class="signature">Forever yours, Sha.</p></div><button class="text-button" id="replay">Relive our journey ↺</button></div>
+    </section>
+  </main>
+  <footer class="site-footer"><button class="text-button" id="back-button">← Previous chapter</button><span id="footer-label">With love, your Sha</span><button class="text-button" id="next-button">Next chapter →</button></footer>
+  <dialog id="photo-dialog" class="photo-dialog"><button class="dialog-close" data-close="photo-dialog" aria-label="Close photo">×</button><img id="dialog-photo" alt=""><p id="dialog-caption"></p><div class="dialog-controls"><button id="photo-prev" class="secondary">← Previous</button><button id="photo-next" class="secondary">Next →</button></div></dialog>
+  <dialog id="music-dialog" class="music-dialog"><button class="dialog-close" data-close="music-dialog" aria-label="Close music options">×</button><p class="eyebrow">A SONG FOR OUR STORY</p><h2>Our little soundtrack</h2><p>Play the song Sha chose for you on YouTube, then come back to our journey.</p><a class="primary" href="https://youtu.be/auCAzRGAJbM?si=sh3zUlmu_Ps20E1d" target="_blank" rel="noopener noreferrer">Open our song ↗</a><p class="muted">YouTube availability and playback depend on your device.</p></dialog>
+  <dialog id="letter-dialog" class="letter-dialog"><button class="dialog-close" data-close="letter-dialog" aria-label="Close letter">×</button><p class="eyebrow">A LITTLE LETTER FROM SHA</p><h2 id="letter-title"></h2><div id="letter-body"></div><p class="signature">With love, Sha ♡</p></dialog>
+  <noscript><div class="noscript">Please enable JavaScript to explore the memories, quiz and surprises.</div></noscript>
+</body>
+</html>
